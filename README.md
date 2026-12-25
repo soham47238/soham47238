@@ -92,13 +92,13 @@ goal: "Building scalable applications 🚀"
 
 <br/>
 
-## 🐍 Contribution Snake
+<!-- ## 🐍 Contribution Snake
 
 <div align="center">
 
 https://github.com/soham47238/blob/output/github-contribution-grid-snake.svg
 
-</div>
+</div> -->
 
 <br/>
 
