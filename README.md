@@ -1,4 +1,4 @@
-````html
+html
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,100:2575fc&height=260&section=header&text=Soham%20Gobindam%20Shaw&fontSize=55&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Java%20Developer%20%7C%20Backend%20Development&descAlignY=55&descSize=20"/>
@@ -128,4 +128,3 @@ Always interested in learning new technologies and building meaningful projects.
 \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:2575fc,100:6a11cb&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:2575fc,100:6a11cb\&height=120\&section=footer)"/>
 
 \</div>
-\`\`\`
