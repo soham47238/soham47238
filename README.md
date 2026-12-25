@@ -92,21 +92,6 @@ goal: "Building scalable applications 🚀"
 
 <br/>
 
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="./github-metrics/stats.svg" width="49%"/>
-<img src="./github-metrics/top-langs.svg" width="41.5%"/>
-
-<br/>
-
-<img src="./github-metrics/streak.svg" width="70%"/>
-
-</div>
-
-<br/>
-
 ## 🐍 Contribution Snake
 
 <div align="center">
