@@ -29,7 +29,7 @@ html
 
 ```yaml
 name: "Soham Gobindam Shaw"
-role: "Java Developer"
+role: "Java Full Stack Developer"
 company: "TCS"
 
 working_with:
@@ -68,7 +68,7 @@ goal: "Building scalable applications 🚀"
 
 **Languages & Web Technologies**
 <br/>
-<img src="https://skillicons.dev/icons?i=java,c,cpp,js,html,css&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=java,python,c,cpp,js,html,css&theme=dark"/>
 
 <br/><br/>
 
