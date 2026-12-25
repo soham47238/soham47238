@@ -96,7 +96,7 @@ goal: "Building scalable applications 🚀"
 
 <div align="center">
 
-<img src="./github-metrics/snake.svg" width="95%"/>
+https://github.com/<soham47238>/<soham47238>/blob/output/github-contribution-grid-snake.svg
 
 </div>
 
