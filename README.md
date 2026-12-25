@@ -1,12 +1,145 @@
-<h1 align="center">Hi 👋, I'm Soham Gobindam Shaw</h1>
-<h3 align="center">A passionate Java Backend developer from India</h3>
+html
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=soham47238&label=Profile%20views&color=0e75b6&style=flat" alt="soham47238" /> </p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,100:2575fc&height=260&section=header&text=Soham%20Gobindam%20Shaw&fontSize=55&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Java%20Developer%20%7C%20Backend%20Development%20%7C%20PL%2FSQL&descAlignY=55&descSize=18"/>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/sohamgshaw/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/sohamgshaw/" height="30" width="40" /></a>
-</p>
+<br/>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> </p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&color=51F565&center=true&vCenter=true&width=700&lines=Java+Developer+%F0%9F%92%BB;Backend+Development+%F0%9F%94%A7;Java+%2B+JSP+%2B+PL%2FSQL+%E2%9A%99%EF%B8%8F;Oracle+%2B+MySQL+Databases+%F0%9F%97%84%EF%B8%8F;Always+Learning+%26+Building+%F0%9F%9A%80" alt="Typing SVG"/>
+
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/sohamgshaw/" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=soham47238&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS"/>
+
+</div>
+
+<br/>
+
+<table>
+<tr>
+<td width="60%" valign="top">
+
+## 🧭 About Me
+
+```yaml
+name: "Soham Gobindam Shaw"
+role: "Java Developer"
+company: "TCS"
+
+working_with:
+  - Java ☕
+  - JSP & Servlets 🌐
+  - PL/SQL 🗄️
+  - Oracle Database
+  - REST APIs 🔗
+
+interests:
+  - Backend Development 🔍
+  - Database Development
+  - Spring Boot ⚙️
+  - Software Engineering 🏗️
+  - Problem Solving 🧠
+
+currently_learning:
+  - Spring Boot
+  - Data Structures & Algorithms
+  - Secure Coding
+
+goal: "Building scalable applications 🚀"
+```
+
+</td>
+<td width="40%">
+<img width="100%" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+</td>
+</tr>
+</table>
+
+<br/>
+
+## ⚡ Tech Arsenal
+
+<div align="center">
+
+**Languages & Web Technologies**
+<br/>
+<img src="https://skillicons.dev/icons?i=java,c,cpp,js,html,css&theme=dark"/>
+
+<br/><br/>
+
+**Frameworks & Technologies**
+<br/>
+<img src="https://skillicons.dev/icons?i=spring,hibernate,angular&theme=dark"/>
+
+<br/><br/>
+
+**Databases**
+<br/>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,oracle&theme=dark"/>
+<br/>
+<img src="https://img.shields.io/badge/PL%2FSQL-Database%20Programming-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
+
+<br/><br/>
+
+**Tools & IDEs**
+<br/>
+<img src="https://skillicons.dev/icons?i=vscode,eclipse,git,github,postman,linux&theme=dark"/>
+
+</div>
+
+<br/>
+
+![](https://capsule-render.vercel.app/api?type=transparent&color=gradient&height=1&section=header)
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img src="./github-metrics/stats.svg" width="49%"/>
+<img src="./github-metrics/top-langs.svg" width="41.5%"/>
+
+<br/>
+
+<img src="./github-metrics/streak.svg" width="70%"/>
+
+</div>
+
+<br/>
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="./github-metrics/snake.svg" width="95%"/>
+
+</div>
+
+<br/>
+
+![](https://capsule-render.vercel.app/api?type=transparent&color=gradient&height=1&section=header)
+
+## 🤝 Let's Build Something Together
+
+<div align="center">
+
+I'm passionate about **Java Development, Backend Engineering, Database Programming, and Problem Solving**.
+
+Always interested in learning new technologies and building meaningful projects.
+
+<br/>
+
+<a href="https://www.linkedin.com/in/sohamgshaw/" target="_blank">
+<img src="https://img.shields.io/badge/Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2575fc,100:6a11cb&height=120&section=footer"/>
+
+</div>
