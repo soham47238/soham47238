@@ -80,13 +80,13 @@ goal: "Building scalable applications 🚀"
 
 **Databases**
 <br/>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,oracle&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=graphql,php,postgres,mysql,mongodb&theme=dark"/>
 
 <br/><br/>
 
 **Tools & IDEs**
 <br/>
-<img src="https://skillicons.dev/icons?i=vscode,eclipse,git,github,postman,linux&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=vscode,idea,eclipse,git,github,postman,linux&theme=dark"/>
 
 </div>
 
